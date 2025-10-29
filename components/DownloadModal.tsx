@@ -102,7 +102,8 @@ function detectSystemInfo() {
 }
 
 async function getReleaseData() {
-  const response = await fetch('https://api.github.com/repos/vedbill-official/vedbill/releases/latest');
+  // Updated to use the correct repo for releases
+  const response = await fetch('https://api.github.com/repos/ravigne/vedbillapp/releases/latest');
   if (!response.ok) throw new Error('Failed to fetch release data');
   return response.json();
 }
