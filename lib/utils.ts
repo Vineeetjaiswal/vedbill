@@ -125,7 +125,13 @@ export function parseDuration(duration: string): number | null {
  */
 export const toTitleCase = (str: string): string => str.replace(/\b\w+\b/g, w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
 
-export const baseUrl = (process.env.NEXT_PUBLIC_API as string).replace("/api", "") || "http://localhost:3000";
+// Safely compute baseUrl from NEXT_PUBLIC_API. During build this env var
+// may be undefined, so guard the replace call to avoid runtime TypeError.
+export const baseUrl = ((): string => {
+  const api = process.env.NEXT_PUBLIC_API;
+  if (typeof api === 'string' && api.length > 0) return api.replace("/api", "");
+  return "http://localhost:3000";
+})();
 
 /**
  * Determines if the current environment is client-side (browser).

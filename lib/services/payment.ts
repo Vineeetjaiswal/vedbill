@@ -2,10 +2,16 @@ import Razorpay from "razorpay"
 import crypto from "crypto"
 import { convertFromSmallestUnit, convertToSmallestUnit } from "../utils"
 
-const instance = new Razorpay({
-  key_id: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID as string,
-  key_secret: process.env.RAZORPAY_KEY_SECRET as string,
-})
+// Lazily create Razorpay instance to avoid construction-time errors during
+// build (when env vars may be undefined). The instance is created on first use.
+function getRazorpayInstance() {
+  const keyId = process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID as string | undefined
+  const keySecret = process.env.RAZORPAY_KEY_SECRET as string | undefined
+  if (!keyId || !keySecret) {
+    throw new Error("Razorpay credentials not configured (NEXT_PUBLIC_RAZORPAY_KEY_ID / RAZORPAY_KEY_SECRET)")
+  }
+  return new Razorpay({ key_id: keyId, key_secret: keySecret })
+}
 
 /**
  * Creates an order on Razorpay.
@@ -25,6 +31,7 @@ export const createOrder = async (amount: number, receipt: string, currency = "I
     receipt,
     payment_capture: paymentCapture,
   }
+  const instance = getRazorpayInstance()
   return instance.orders.create(options)
 }
 
@@ -35,6 +42,7 @@ export const createOrder = async (amount: number, receipt: string, currency = "I
  * @returns Promise resolving to the order details.
  */
 export const fetchOrder = async (orderId: string) => {
+  const instance = getRazorpayInstance()
   return instance.orders.fetch(orderId)
 }
 
@@ -69,6 +77,7 @@ export const verifyPaymentSignature = (params: {
 export const capturePayment = async (paymentId: string, amount: number, currency = "INR") => {
   // Convert to smallest currency unit while preserving precision
   const amountInSmallestUnit = convertToSmallestUnit(amount, currency)
+  const instance = getRazorpayInstance()
   return instance.payments.capture(paymentId, amountInSmallestUnit, currency)
 }
 
@@ -85,6 +94,7 @@ export const refundPayment = async (paymentId: string, amount?: number, currency
     // Convert to smallest currency unit while preserving precision
     options.amount = convertToSmallestUnit(amount, currency)
   }
+  const instance = getRazorpayInstance()
   return instance.payments.refund(paymentId, options)
 }
 
