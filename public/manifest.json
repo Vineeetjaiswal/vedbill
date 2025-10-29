@@ -1,0 +1,28 @@
+{
+  "name": "VedBill",
+  "short_name": "VedBill",
+    "description": "GST Billing and Accounting Software",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffff",
+    "theme_color": "#001F5A",
+    "icons": [
+      {
+        "src": "/icons/icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "/icons/icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "orientation": "portrait",
+    "prefer_related_applications": false,
+    "categories": ["finance", "business", "accounting"],
+    "related_applications": [],
+    "offline_enabled": true
+  }

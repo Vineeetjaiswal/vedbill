@@ -1,0 +1,238 @@
+:root {
+    --primary-color: #1A3B6C;
+    --secondary-color: #4A6FA5;
+    --accent-color: #2E8B57;
+    --text-color: #2C3E50;
+    --light-text: #576574;
+    --background-light: #F4F6F9;
+    --background-dark: #E9EDF3;
+    --border-radius: 12px;
+    --box-shadow: 0 10px 20px rgba(0, 31, 90, 0.1);
+}
+
+body {
+    font-family: 'Inter', 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-light);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+@media (max-width: 1200px) {
+    html {
+        font-size: 15px;
+    }
+}
+@media (max-width: 992px) {
+    html {
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+}
+@media (max-width: 576px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+.about-page .about-hero {
+    background: var(--secondary-color);
+    color: white;
+    padding: 80px 0;
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.about-page .hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.about-page .hero-content {
+    flex: 1;
+    max-width: 600px;
+    position: relative;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.about-page .hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.about-page .hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.about-page .features-box {
+    background-color: #FF6347;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-page .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about-page .feature-icon {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.about-page .feature-text {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.about-page .about-story {
+    background-color: #f8f9fa;
+    padding: 80px 0;
+}
+
+.about-page .story-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.about-page .story-content h2 {
+    color: #333;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+
+.about-page .story-content h3 {
+    color: #666;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin-top: 30px;
+    max-width: 900px;
+}
+
+@media (max-width: 768px) {
+    .about-page .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .about-page .hero-content p {
+        font-size: 1rem;
+    }
+    .about-page .features-box {
+        width: 100%;
+        max-width: 600px;
+    }
+    .about-page .story-content h2 {
+        font-size: 28px;
+    }
+    .about-page .story-content h3 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+.about-page .mvv-section {
+    background-color: var(--background-dark);
+}
+
+.about-page .section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.about-page .mvv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .about-page .mvv-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .about-page .mvv-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.about-page .mvv-card {
+    background: var(--white);
+    text-align: center;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 8px 15px rgba(0, 31, 90, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.about-page .mvv-card:hover {
+    transform: translateY(-10px);
+}
+
+.about-page .values-list {
+    list-style: none;
+    padding: 0;
+}
+
+.about-page .values-list li {
+    margin: 0.5rem 0;
+    color: var(--light-text);
+}
+
+.about-page .about-cta {
+    text-align: center;
+    background-color: var(--background-dark);
+    padding: 4rem 2rem;
+}
+
+.about-page .about-cta h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.about-page .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}

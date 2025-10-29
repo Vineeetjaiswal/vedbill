@@ -1,0 +1,53 @@
+# Robots.txt for Vedbill
+
+# Global Crawling Directives
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /pricing
+Allow: /contact
+
+# Disallow Sensitive or Private Pages
+Disallow: /dashboard
+Disallow: /login
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap Location
+Sitemap: https://www.vedbill.com/sitemap.xml
+
+# Crawl-delay to be respectful of server resources
+Crawl-delay: 10
+
+# Specific Bot Configurations
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 5
+
+# Block Potentially Harmful Bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Additional Security Measures
+User-agent: Yandex
+Disallow: /private/
+Disallow: /admin/
+
+# Protect API and Backend Endpoints
+Disallow: /api/
+Disallow: /backend/
+Disallow: /wp-admin/  # Standard precaution
