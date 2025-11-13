@@ -231,7 +231,7 @@ export default function PricingPageWrapper({ initialData }: PricingPageWrapperPr
         key: data.razorpay_key,
         amount: data.amount,
         currency: data.currency,
-        name: "Paper Bill",
+        name: "VedBill",
         description: `Payment for ${data.plan.name}`,
         order_id: data.order_id,
         handler: async (response: any) => {

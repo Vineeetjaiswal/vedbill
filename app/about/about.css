@@ -1,18 +1,18 @@
 :root {
-    --primary-color: #1A3B6C;
-    --secondary-color: #4A6FA5;
-    --accent-color: #2E8B57;
-    --text-color: #2C3E50;
-    --light-text: #576574;
-    --background-light: #F4F6F9;
-    --background-dark: #E9EDF3;
-    --border-radius: 12px;
-    --box-shadow: 0 10px 20px rgba(0, 31, 90, 0.1);
+    --primary-color: #ffab6b;
+    --secondary-color: #ffeaa7;
+    --accent-color: #6c5ce7;
+    --text-color: #2d3436;
+    --light-text: #636e72;
+    --background-light: #50bdec;
+    --background-dark: #340460;
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --border-radius: 16px;
+    --box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 body {
-    font-family: 'Inter', 'Roboto', sans-serif;
-    line-height: 1.6;
+    font-family: "Inter", sans-serif;
     color: var(--text-color);
     background-color: var(--background-light);
 }
@@ -27,212 +27,206 @@ html {
     font-size: 16px;
 }
 
-@media (max-width: 1200px) {
-    html {
-        font-size: 15px;
-    }
-}
-@media (max-width: 992px) {
-    html {
-        font-size: 14px;
-    }
-}
-@media (max-width: 768px) {
-    html {
-        font-size: 14px;
-    }
-}
-@media (max-width: 576px) {
-    html {
-        font-size: 13px;
-    }
-}
+/* Responsive Font Scaling */
+@media (max-width: 1200px) { html { font-size: 15px; } }
+@media (max-width: 992px) { html { font-size: 14px; } }
+@media (max-width: 768px) { html { font-size: 14px; } }
+@media (max-width: 576px) { html { font-size: 13px; } }
 
+/* ✅ HERO SECTION */
 .about-page .about-hero {
-    background: var(--secondary-color);
+    background: linear-gradient(135deg, #1e1d1c, #6c47db);
     color: white;
-    padding: 80px 0;
-    position: relative;
-    min-height: 400px;
+    padding: 90px 0;
+    min-height: 430px;
     display: flex;
     align-items: center;
+    position: relative;
+    overflow: hidden;
 }
 
-.about-page .hero-container {
-    max-width: 1200px;
+.about-page .about-hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    top: -80px;
+    right: -100px;
+    filter: blur(60px);
+}
+
+.hero-container {
+    max-width: 1250px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 80px 20px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 40px;
+    align-items: middle center;
+    gap: 60px;
     position: relative;
-    z-index: 2;
+    z-index: 5;
 }
 
-.about-page .hero-content {
-    flex: 1;
-    max-width: 600px;
-    position: relative;
-    margin: 0 auto;
-    padding: 0 2rem;
-}
-
-.about-page .hero-content h1 {
-    font-size: 3.5rem;
-    font-weight: 700;
-    margin-bottom: 1.5rem;
+/* ✅ Better modern gradient – soft gold + warm white */
+.hero-content h1 {
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    font-weight: 800;
+    line-height: 1.1;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    background: linear-gradient(92deg, #ffffff 0%, #ffe8b0 40%, #ffd37d 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Optional subtle glow */
+    filter: drop-shadow(0px 2px 10px rgba(255, 223, 150, 0.25));
+    margin-bottom: 1.4rem;
 }
 
-.about-page .hero-content p {
-    font-size: 1.2rem;
-    max-width: 600px;
-    line-height: 1.6;
-    opacity: 0.9;
+/* ✅ Clean neutral text with perfect readability */
+.hero-content p {
+    font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+    line-height: 1.75;
+    color: #e8e8e8;
+    max-width: 580px;
+    opacity: 0.95;
 }
 
-.about-page .features-box {
-    background-color: #FF6347;
+/* ✅ Optional extra: smooth fade-in animation */
+.hero-content {
+    animation: fadeUp 0.9s ease-out;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ✅ FEATURE BOXES */
+.features-box {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
     padding: 30px;
-    border-radius: 8px;
-    width: 400px;
+    border-radius: 20px;
+    width: 420px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    gap: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: var(--box-shadow);
 }
 
-.about-page .feature-item {
+.feature-item {
     display: flex;
     align-items: center;
     gap: 1rem;
 }
 
-.about-page .feature-icon {
-    font-size: 1.5rem;
+.feature-text {
+    font-size: 1.05rem;
+    font-weight: 600;
     color: white;
 }
 
-.about-page .feature-text {
-    font-size: 1rem;
-    font-weight: 500;
+/* ✅ STORY SECTION */
+.about-story {
+    padding: 90px 0;
+    background: #fafafa;
 }
 
-.about-page .about-story {
-    background-color: #f8f9fa;
+.story-content h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--accent-color);
+    text-transform: uppercase;
+}
+
+.story-content h3 {
+    font-size: 20px;
+    color: var(--light-text);
+    max-width: 900px;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+/* ✅ MISSION VISION VALUES */
+.mvv-section {
+    background: linear-gradient(135deg, #dfe6e9, #ffeaa7);
     padding: 80px 0;
 }
 
-.about-page .story-content {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-.about-page .story-content h2 {
-    color: #333;
-    font-size: 32px;
-    font-weight: 700;
-    text-transform: uppercase;
-    position: relative;
-    display: inline-block;
-}
-
-.about-page .story-content h3 {
-    color: #666;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.8;
-    margin-top: 30px;
-    max-width: 900px;
-}
-
-@media (max-width: 768px) {
-    .about-page .hero-content h1 {
-        font-size: 2.5rem;
-    }
-    .about-page .hero-content p {
-        font-size: 1rem;
-    }
-    .about-page .features-box {
-        width: 100%;
-        max-width: 600px;
-    }
-    .about-page .story-content h2 {
-        font-size: 28px;
-    }
-    .about-page .story-content h3 {
-        font-size: 16px;
-        line-height: 1.6;
-    }
-}
-
-.about-page .mvv-section {
-    background-color: var(--background-dark);
-}
-
-.about-page .section-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 4rem 2rem;
-}
-
-.about-page .mvv-grid {
+.mvv-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
 }
 
-@media (max-width: 1024px) {
-    .about-page .mvv-grid {
+@media (max-width: 992px) {
+    .mvv-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 @media (max-width: 768px) {
-    .about-page .mvv-grid {
+    .mvv-grid {
         grid-template-columns: 1fr;
     }
 }
 
-.about-page .mvv-card {
-    background: var(--white);
+.mvv-card {
+    background: white;
+    padding: 2.2rem;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
     text-align: center;
-    padding: 2rem;
-    border-radius: var(--border-radius);
-    box-shadow: 0 8px 15px rgba(0, 31, 90, 0.08);
-    transition: transform 0.3s ease;
 }
 
-.about-page .mvv-card:hover {
-    transform: translateY(-10px);
+.mvv-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
 }
 
-.about-page .values-list {
-    list-style: none;
-    padding: 0;
-}
-
-.about-page .values-list li {
-    margin: 0.5rem 0;
+.values-list li {
+    margin: 0.6rem 0;
     color: var(--light-text);
 }
 
-.about-page .about-cta {
+/* ✅ CALL TO ACTION */
+.about-cta {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    padding: 80px 30px;
     text-align: center;
-    background-color: var(--background-dark);
-    padding: 4rem 2rem;
+    color: white;
 }
 
-.about-page .about-cta h2 {
-    color: var(--primary-color);
-    margin-bottom: 1rem;
+.about-cta h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
-.about-page .cta-buttons {
+.cta-buttons {
+    margin-top: 25px;
     display: flex;
     justify-content: center;
     gap: 1rem;
-    margin-top: 2rem;
 }

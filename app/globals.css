@@ -27,10 +27,10 @@ body {
 
 
 :root {
-  --primary-gradient: linear-gradient(90deg, #001F5A, #788bb3);
-  --primary-color: #001F5A;
-  --primary-light: #002b80;
-  --primary-dark: #001333;
+  --primary-gradient: linear-gradient(90deg, #f53b16, #ccd7ef);
+  --primary-color: #f42112;
+  --primary-light: #f7f9fc;
+  --primary-dark: #e6ebf3;
   --white: #FFFFFF;
   --black: #000000;
   --gray: #6c757d;

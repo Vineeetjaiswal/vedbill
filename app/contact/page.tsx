@@ -50,7 +50,7 @@ export default function ContactPage() {
                 </div>
                 <div className="info">
                   <h3>Phone Number</h3>
-                  <p>+917302-279-033</p>
+                  <p>+917016933123,9305033269</p>
                 </div>
               </div>
               <div className="contact-card">
@@ -64,8 +64,8 @@ export default function ContactPage() {
                 <div className="icon"><MapPin /></div>
                 <div className="info">
                   <h3>Location</h3>
-                  <p>231, Katan Pahari, Shiv Durga Vihar,</p>
-                  <p> Faridabad, Haryana 121009, India,</p>
+                  <p>Hsr Layout ,</p>
+                  <p> Banglore, Karnataka 560102, India,</p>
                 </div>
               </div>
               <div className="contact-card">

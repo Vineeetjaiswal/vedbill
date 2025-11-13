@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description: siteConfig.description + ' Save time with our automated billing system that generates invoices, tracks payments, and manages recurring billing effortlessly.',
   openGraph: {
     title: `${siteConfig.name} - Smart Billing for Smarter Businesses`,
-    description: siteConfig.description + ' Save time with our automated billing system that generates invoices, tracks payments, and manages recurring billing effortlessly.',
+    description: siteConfig.description + ' ',
     url: siteConfig.url + '/',
     siteName: siteConfig.name,
     images: [
       {
         url: '/assets/logo.png',
-        width: 800,
+        width: 1000,
         height: 600,
         alt: `${siteConfig.name} Logo`
       }
@@ -41,42 +41,41 @@ export default function Home() {
         <div className="hero-content">
             <h1>Welcome to VedBill</h1>
             <h1>Your All-in-One Billing Solution.</h1>
-            <p>Smart Billing for Smarter Businesses.</p>
+            <p>Smart Billing Software for Smarter Businesses.</p>
             <DownloadButton className="download-trigger">Download VedBill Now</DownloadButton>
         </div>
         <div className="hero-image">
-            <img src="/assets/IMG_2586.JPEG" alt="VedBill Dashboard Interface" />
+        <img src="/assets/frontvedbill.png" alt="front " />
         </div>
     </section>
     <section className="why-us-section">
         <div className="section-container">
             <div className="why-us-content">
                 <div className="why-us-text">
-                    <h2>Why Businesses Trust Us</h2>
+                    <h2>What Makes Our Billing Software Different from Others</h2>
                     <ul className="trust-points">
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Effortless Billing</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Inventory Made Simple</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> E-Commerce Integration</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Stay GST-Ready or Choose Other Tax Types</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Multi-Currency Support</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Change Language Preferences</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> User-Friendly Interface</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Affordable Pricing</li>
-                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Free to Use on Mobile</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Quick & Smart Invoicing</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Easy to manage Inventory </li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Online Store & Payment Integration</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> One Click GST Reports</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Multi-Currency & Multi-Language Options</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Clean, Modern & Easy Interface</li>
+                        <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Cost-Effective & Scalable Solution</li>
+
                     </ul>
                 </div>
                 <div className="stats-container">
                     <div className="stat-item">
-                        <h3>10K+</h3>
-                        <p>Active Users</p>
+                        <h3>5k+</h3>
+                        <p>Trusted Users</p>
                     </div>
                     <div className="stat-item">
-                        <h3>4.8/5</h3>
-                        <p>Customer Rating</p>
+                        <h3>24X7</h3>
+                        <p>Customer Support</p>
                     </div>
                     <div className="stat-item">
-                        <h3>12HRS</h3>
-                        <p>Premium Support</p>
+                        <h3>4.9/5</h3>
+                        <p>Rating</p>
                     </div>
                 </div>
             </div>
@@ -84,7 +83,7 @@ export default function Home() {
     </section>
 
     <div className="container content-container" id="content">
-    <h1>Customize Your Invoices of your choice with VedBill</h1>
+    <h1>Awesome Templates </h1>
     </div>
 
     <div className="image-carousel">
@@ -93,7 +92,6 @@ export default function Home() {
             <img src="/assets/temp-7.webp" loading="lazy" alt="Image 2" draggable="false" />
             <img src="/assets/temp-12.webp" loading="lazy" alt="Image 3" draggable="false" />
             <img src="/assets/temp-13.webp" loading="lazy" alt="Image 4" draggable="false" />
-            
             <img src="/assets/temp-1.webp" loading="lazy" alt="Image 1" draggable="false" />
             <img src="/assets/temp-7.webp" loading="lazy" alt="Image 2" draggable="false" />
             <img src="/assets/temp-12.webp" loading="lazy" alt="Image 3" draggable="false" />
@@ -111,11 +109,12 @@ export default function Home() {
                 <img src="/assets/feature.png" alt="Automated Billing Dashboard" />
             </div>
             <div className="feature-text">
-                <h2>Automated Billing Made Easy</h2>
-                <p>Save time with our automated billing system that generates invoices, tracks payments, and manages recurring billing effortlessly.</p>
+                <h2>Effortless Billing for Modern Businesses.</h2>
+                <p>Quick GST invoices — because your time matters..</p>
                 <ul className="feature-bullets">
                     <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Invoicing</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Inventory Management</li>
+                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Stock Management</li>
+                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> AI Voice Billing</li>
                     <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Expense Tracking</li>
                 </ul>
                 <a href="#" className="learn-more">Learn More <ArrowRight size={16} style={{marginLeft: 6, verticalAlign: 'middle'}} /></a>
@@ -178,7 +177,7 @@ export default function Home() {
     <section className="download">
         <div className="download-content">
             <h2>Start Your Free Trial Today!</h2>
-            <p>Download our software to take your billing process to the next level</p>
+            <p>Take your billing to the next level—download now.</p>
             <DownloadButton className="download-btn download-trigger">Download Now</DownloadButton>
             <div className="os-options">
                 <div className="os-option">
@@ -204,18 +203,18 @@ export default function Home() {
     <div className="unique-feature-section">
         <div className="feature-card">
             <img src="assets/exchange.gif" loading="lazy" alt="Multi-Currency Support" width="40" height="40" />
-            <h3>Multi-Currency Support</h3>
-            <p>Seamlessly handle transactions in multiple currencies to cater to global customers.</p>
+            <h3>Global Currency Billing</h3>
+            <p>Handle payments in ₹, $, €, £ — and more! Seamlessly bill clients around the world with automatic conversions.</p>
         </div>
         <div className="feature-card">
             <img src="assets/translator.gif" loading="lazy" alt="Multi-Language Support" width="40" height="40" />
             <h3>Multi-Language Support</h3>
-            <p>Our app is available in multiple languages, ensuring seamless usability for everyone.</p>
+            <p>VedBill supports multiple languages like English, Hindi, Tamil, and Kannada, so you can manage billing comfortably in your own language..</p>
         </div>
         <div className="feature-card">
             <img src="assets/backup.gif" loading="lazy" alt="Auto Backup" width="40" height="40" />
-            <h3>Auto Backup</h3>
-            <p>Automatically back up your data to ensure it's safe and easily recoverable.</p>
+            <h3>Smart Auto Backup</h3>
+            <p>Keep your data safe with automatic cloud backups — always protected and ready to restore anytime.</p>
         </div>
         <div className="feature-card">
             <img src="assets/settings.gif" loading="lazy" alt="Custom Invoice" width="40" height="40" />
@@ -225,12 +224,12 @@ export default function Home() {
         <div className="feature-card">
             <img src="assets/paper-plane.gif" loading="lazy" alt="Payment Reminder" width="40" height="40" />
             <h3>Payment Reminder</h3>
-            <p>Automatically send reminders to clients for pending payments, ensuring timely settlements.</p>
+            <p> Send timely reminders to clients for unpaid invoices — easy to set up, simple to track..</p>
         </div>
         <div className="feature-card">
             <img src="assets/search.gif" loading="lazy" alt="GST Filing" width="40" height="40" />
             <h3>GST Filing</h3>
-            <p>Seamlessly generate and file GST-compliant invoices, ensuring your business stays tax-ready.</p>
+            <p>Create and file GST-compliant invoices in minutes—keeping your business accurate, compliant, and stress-free.</p>
         </div>
     </div>
 
@@ -246,12 +245,12 @@ export default function Home() {
                         <Star size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                         <Star size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                     </div>
-                    <div className="quote">"VedBill has transformed our billing process. The software is intuitive and the inventory management features have saved us countless hours."</div>
+                    <div className="quote">"“VedBill made our billing super easy and quick. The software is simple, and inventory management saves us so much time.."</div>
                     <div className="author">
-                        <img src="/assets/smallbusines.JPG" alt="Business Owner" />
+                        <img src="/assets/sudhir.jpg" alt="Business Owner" />
                         <div className="author-info">
-                            <h4>Rakesh</h4>
-                            <p>Small Business Owner</p>
+                            <h4>Sudhir Tiwari</h4>
+                            <p>Retail Business Owner</p>
                         </div>
                     </div>
                 </div>
@@ -264,11 +263,11 @@ export default function Home() {
                         <Star size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                         <StarHalf size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                     </div>
-                    <div className="quote">"The GST compliance features are a game-changer. Everything is automated and always up to date with the latest regulations."</div>
+                    <div className="quote">"“VedBill’s GST compliance tools are a real game-changer — everything runs automatically and stays updated with every regulation.”."</div>
                     <div className="author">
                         <img src="/assets/accountant.JPG" alt="Accountant" />
                         <div className="author-info">
-                            <h4>Alok Gupta</h4>
+                            <h4>N MURALI KRISHNA & CO.</h4>
                             <p>Chartered Accountant</p>
                         </div>
                     </div>
@@ -282,12 +281,12 @@ export default function Home() {
                         <Star size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                         <StarHalf size={16} style={{color: '#FFD700', verticalAlign: 'middle'}} />
                     </div>
-                    <div className="quote">"Customer support is exceptional. Any questions we have are answered promptly, and the team is always helpful."</div>
+                    <div className="quote">"Customer support is amazing! The team is always quick to help and super friendly.."</div>
                     <div className="author">
                         <img src="/assets/retail.JPG" alt="Retail Manager" />
                         <div className="author-info">
-                            <h4>Suman Jha</h4>
-                            <p>Retail Manager</p>
+                            <h4>Krishna Jaiswal</h4>
+                            <p>Manufacturing Business Owner</p>
                         </div>
                     </div>
                 </div>

@@ -4,15 +4,15 @@ export const siteConfig = {
   shortDes: "Free GST Billing and Accounting Software",
   url: "https://vedbill.in",
     contacts: {
-        phone: "+918884-555-495",
+        phone: " +917016933123, 9305033269",
   email: "support@vedbill.in",
         location: {
-            full: "231, Katan Pahari, Shiv Durga Vihar, Faridabad, Delhi 110044, India",
+            full: "Hsr Layout, Bangalore, Karnataka 560102, India",
             parts: {
-                address: "231, Katan Pahari, Shiv Durga Vihar",
-                city: "Faridabad",
-                state: "Haryana",
-                postalCode: "121009",
+                address: "Hsr Layout,",
+                city: "Bangalore",
+                state: "Karnataka",
+                postalCode: "560102",
                 country: "India"
             }
         },

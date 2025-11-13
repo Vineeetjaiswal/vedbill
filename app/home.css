@@ -142,13 +142,30 @@
     margin-right: 1rem;
     font-size: 1.3rem;
 }
-
 .stats-container {
-    display: flex;
-    gap: 2rem;
-    flex: 1;
-    justify-content: flex-end;
+  background: linear-gradient(145deg, #f07b7b, #C92A2A);
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
 }
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+}
+
 
 .stat-item {
     text-align: center;
@@ -425,7 +442,7 @@
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 3rem;
-    background: linear-gradient(90deg, #ffffff, #e0e0e0);
+    background: linear-gradient(90deg, #ffffff, #111111);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -440,7 +457,7 @@
 }
 
 .testimonial-card {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(238, 234, 234, 0.1);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
     padding: 2rem;
