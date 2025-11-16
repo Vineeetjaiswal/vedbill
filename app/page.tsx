@@ -6,7 +6,9 @@ import Link from 'next/link';
 import FAQ from '@/components/FAQ';
 import { siteConfig } from '@/lib/data';
 import { Metadata } from "next";
+import FeaturesSection from "@/components/FeaturesSection";
 
+  
 export const metadata: Metadata = {
   title: `${siteConfig.name} - Smart Billing for Smarter Businesses`,
   description: siteConfig.description + ' Save time with our automated billing system that generates invoices, tracks payments, and manages recurring billing effortlessly.',
@@ -103,76 +105,9 @@ export default function Home() {
         </div>
     </div>
 
-    <section className="feature-detail left-image">
-        <div className="feature-detail-container">
-            <div className="feature-image">
-                <img src="/assets/feature.png" alt="Automated Billing Dashboard" />
-            </div>
-            <div className="feature-text">
-                <h2>Effortless Billing for Modern Businesses.</h2>
-                <p>Quick GST invoices — because your time matters..</p>
-                <ul className="feature-bullets">
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Invoicing</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Stock Management</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> AI Voice Billing</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Expense Tracking</li>
-                </ul>
-                <a href="#" className="learn-more">Learn More <ArrowRight size={16} style={{marginLeft: 6, verticalAlign: 'middle'}} /></a>
-            </div>
-        </div>
-    </section>
 
-    <section className="feature-detail right-image">
-        <div className="feature-detail-container">
-            <div className="feature-text">
-                <h2>Comprehensive Analytics at Your Fingertips</h2>
-                <p>Get actionable insights with real-time analytics to track your business performance and make informed decisions.</p>
-                <ul className="feature-bullets">
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> VAT Billing</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Payment Reminders</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Multi User Access</li>
-                </ul>
-                <a href="#" className="learn-more">Learn More <ArrowRight size={16} style={{marginLeft: 6, verticalAlign: 'middle'}} /></a>
-            </div>
-            <div className="feature-image">
-                <img src="/assets/fastbilling.webp" alt="fastbilling" />
-            </div>
-        </div>
-    </section>
+    <FeaturesSection />
 
-    <section className="feature-detail left-image">
-        <div className="feature-detail-container">
-            <div className="feature-image">
-                <img src="/assets/inventory.gif" alt="Automated Billing Dashboard" />
-            </div>
-            <div className="feature-text">
-                <h2>Inventory Management Made Simple</h2>
-                <ul className="feature-bullets">
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Current inventory</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Openning Stock</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Closing Stock</li>
-                </ul>
-                <a href="#" className="learn-more">Learn More <ArrowRight size={16} style={{marginLeft: 6, verticalAlign: 'middle'}} /></a>
-            </div>
-        </div>
-    </section>
-
-     <section className="feature-detail right-image">
-        <div className="feature-detail-container">
-            <div className="feature-text">
-                <h2>Multi-Language Support</h2>
-                <ul className="feature-bullets">
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Change Language Preferences</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Region-Specific Translations</li>
-                    <li><CheckCircle size={16} style={{marginRight: 6, verticalAlign: 'middle'}} /> Read and Write in Multiple Languages</li>
-                </ul>
-                <a href="#" className="learn-more">Learn More <ArrowRight size={16} style={{marginLeft: 6, verticalAlign: 'middle'}} /></a>
-            </div>
-            <div className="feature-image">
-                <img src="/assets/lang.gif" alt="Multi-Language" />
-            </div>
-        </div>
-    </section>
 
     <section className="download">
         <div className="download-content">
